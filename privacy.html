@@ -1,70 +1,123 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Privacy Policy – Carofy</title>
+<meta name="description" content="How Carofy handles your data: projects stay on your device, no account required.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fbfaf7;--fg:#1d1d1f;--mut:#6b6b70;--ln:#e4e1da;--ac:#1f3a2e}
-@media(prefers-color-scheme:dark){:root{--bg:#161614;--fg:#ececea;--mut:#9a9a9f;--ln:#2e2e2b;--ac:#9fd3b5}}
+:root{color-scheme:light;--bg:#fff;--soft:#f6f5f1;--fg:#1a1d1b;--mut:#62675f;--ln:#e8e6df;--ac:#2f5d46;--acs:#e7f0ea}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 Georgia,"Times New Roman",serif}
-main{max-width:46rem;margin:0 auto;padding:3rem 1.25rem 5rem}
-h1{font:700 2.1rem/1.2 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;margin:0 0 .4rem}
-h2{font:600 1.2rem/1.3 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;margin:2.4rem 0 .6rem;padding-top:1.4rem;border-top:1px solid var(--ln)}
-p,li{margin:.5rem 0}.meta{color:var(--mut);font-size:.95rem}
-a{color:var(--ac)}a:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
-</style>
-</head><body><main>
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 Inter,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--ac);text-underline-offset:2px;word-break:break-word}
+a:focus-visible{outline:2px solid var(--ac);outline-offset:2px;border-radius:3px}
+header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--ln)}
+.bar{max-width:760px;margin:0 auto;padding:.9rem 1.25rem;display:flex;justify-content:space-between;align-items:center}
+.brand{font-weight:800;font-size:1.1rem;color:var(--fg);text-decoration:none;letter-spacing:-.01em}
+.bar nav a{color:var(--mut);text-decoration:none;font-size:.92rem;margin-left:1.2rem}
+.bar nav a:hover{color:var(--ac)}
+main{max-width:760px;margin:0 auto;padding:3rem 1.25rem 4rem}
+.tag{display:inline-block;background:var(--acs);color:var(--ac);font-weight:600;font-size:.85rem;padding:.2rem .75rem;border-radius:99px}
+h1{font-size:clamp(2.2rem,6vw,3.2rem);line-height:1.1;letter-spacing:-.03em;font-weight:800;margin:.9rem 0 1rem}
+.meta{color:var(--mut);font-size:.95rem;margin:0 0 1.75rem}
+.meta b{color:var(--fg);font-weight:600}
+.short{background:var(--acs);border-radius:16px;padding:1.2rem 1.4rem;margin:0 0 1.5rem}
+.short p{margin:0}
+h2{font-size:1.35rem;line-height:1.3;letter-spacing:-.015em;margin:2.6rem 0 .6rem;scroll-margin-top:5rem}
+h2 i{font-style:normal;color:var(--ac);margin-right:.55rem}
+p{margin:.65rem 0}
+dl{margin:.8rem 0}
+dt{font-weight:700;margin-top:.9rem}
+dd{margin:.1rem 0 0;color:var(--mut)}
+address{font-style:normal;background:var(--soft);border:1px solid var(--ln);border-radius:14px;padding:1rem 1.2rem;margin:.9rem 0}
+footer{border-top:1px solid var(--ln);background:var(--soft)}
+.foot{max-width:760px;margin:0 auto;padding:1.5rem 1.25rem calc(1.5rem + env(safe-area-inset-bottom,0px));display:flex;flex-wrap:wrap;gap:.6rem 1.5rem;justify-content:space-between;color:var(--mut);font-size:.9rem}
+.foot a{color:var(--mut);margin-right:1rem}
+</style></head>
+<body>
+<header><div class="bar">
+<a class="brand" href="./">Carofy</a>
+<nav><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+</div></header>
+
+<main>
+<span class="tag">Legal</span>
 <h1>Privacy Policy</h1>
-<p class="meta">Carofy · Effective date: December 1, 2026</p>
+<p class="meta"><b>Effective date:</b> December 2, 2026 &nbsp;·&nbsp; <b>Operator:</b> Gromenkov Alexander &nbsp;·&nbsp; <b>Contact:</b> <a href="mailto:instyteam@gmail.com">instyteam@gmail.com</a></p>
 
-<p>This Privacy Policy explains how the Carofy mobile application ("Carofy", "the App"), operated by Alexander Gromenkov, an individual based in Belarus ("we", "us"), handles information. In short: no account is required, your projects stay on your device, and we collect only limited analytics and crash data.</p>
+<div class="short"><p><b>Short version:</b> Carofy needs no account. Your projects, photos and videos stay on your device. We use third-party services only for AI text generation, stock search, subscriptions and analytics. We do not sell personal data or use it for targeted advertising.</p></div>
 
-<h2>1. Information we do not collect</h2>
-<ul>
-<li>We do not require registration, and we do not ask for your name, email or phone number inside the App.</li>
-<li>We do not receive or store your projects, photos or videos. They are stored locally on your device.</li>
-<li>We do not show ads or sell your data.</li>
-</ul>
+<h2 id="s1"><i>1</i>Who we are</h2>
+<p>This Privacy Policy explains how Carofy, an iOS content creation application operated by Gromenkov Alexander, handles personal data. The operator is the data controller for processing under its control. Contact details appear in section 14. No registration, Carofy account or cross-device project synchronization is required. This notice is not blanket consent to processing.</p>
 
-<h2>2. Information we collect</h2>
-<p><strong>Analytics and diagnostics.</strong> We use Firebase (Google) and Amplitude to understand how the App is used and to fix crashes. This may include app interactions (for example, which templates or features are used), crash reports, device model, operating system version, app version, language, approximate region derived from IP address, and randomly generated identifiers. This data is not linked by us to your real-world identity.</p>
-<p><strong>Subscription data.</strong> Subscriptions are managed through Adapty. Adapty receives purchase and subscription status information and an identifier for your installation so that we can unlock paid features. Payments are handled by Apple; we never see your payment card details.</p>
-<p><strong>AI text generation.</strong> When you use text generation, the text and instructions you enter are sent to OpenRouter and the AI model provider it routes to, in order to produce a response. We do not intentionally attach your identity to these requests. Please do not enter personal or confidential information.</p>
-<p><strong>Stock images.</strong> If you search or load stock images, your search terms and the technical data needed to download images (such as IP address) are sent to Pixabay and Unsplash.</p>
+<h2 id="s2"><i>2</i>Information on your device</h2>
+<p>Your projects, imported photos and videos, drafts, generated text and editing results are stored locally on your device. Carofy does not maintain a cloud repository of your projects. You may export files to Photos or Files. Device backup and operating system services may retain copies according to your Apple settings. Local media is processed on the device for editing and export.</p>
 
-<h2>3. Access to your photo library</h2>
-<p>With your permission, the App reads photos and videos you choose so you can use them in a project, and writes to your gallery to save exports and create a Carofy album. This content is processed on your device and is not uploaded to us. You can change this permission in your device settings.</p>
+<h2 id="s3"><i>3</i>AI generation</h2>
+<p>When you request AI content, the text you submit, together with instructions and generation settings needed to produce the result, is transmitted over an encrypted connection to OpenRouter and the underlying AI model providers. The result is returned to your device. Prompts may contain personal information if you include it. Do not submit sensitive or unnecessary personal data about yourself or others. Carofy uses requests to provide the requested generation. OpenRouter prompt and response content logging is disabled for Carofy, as configured by the operator; technical request metadata may still be retained. Underlying providers may have their own processing and retention practices. See <a href="https://openrouter.ai/privacy">openrouter.ai/privacy</a> and <a href="https://openrouter.ai/docs/guides/privacy/data-collection">OpenRouter data collection guide</a>. Where required, we obtain permission before sending personal data to external AI services.</p>
 
-<h2>4. Sharing to other apps</h2>
-<p>When you share a result to Instagram, LinkedIn or another app, or via the system share menu, the content is passed to the app you choose and is then governed by that app's privacy policy. For TikTok, we use TikTok Share Kit to send your photo or video to the TikTok app on your device. We do not use TikTok Login Kit and do not access your TikTok account or data.</p>
+<h2 id="s4"><i>4</i>Voice and device permissions</h2>
+<p>Voice input is transcribed locally using iOS speech recognition. Carofy does not send raw audio to its AI service. If you choose to submit transcribed text for AI generation, that text is processed as described above. Photos, camera, microphone, speech recognition and file access are used for the relevant editing, import, capture or dictation functions. Notification permission may be requested for app-related notifications if available. You can manage permissions in iOS Settings; denying a permission may limit the corresponding feature.</p>
 
-<h2>5. How we use information</h2>
-<ul>
-<li>To provide and improve the App and its templates and features.</li>
-<li>To find and fix bugs and crashes.</li>
-<li>To manage subscriptions and unlock paid features.</li>
-<li>To provide text generation you request.</li>
-</ul>
+<h2 id="s5"><i>5</i>Analytics and app operation</h2>
+<p>Firebase (Google) and Amplitude are used to understand feature usage and improve Carofy. Firebase also supports the operation and configuration of Inspirations. Depending on SDK configuration, processed data may include installation or device identifiers, app and OS version, device model, language, approximate region inferred from network data, IP address, timestamps, session and interaction events, and diagnostic information. Events may relate to onboarding, generation usage, editor tools, templates, export and subscription screens. These identifiers can be personal data even without an account. We use analytics for product improvement, reliability and understanding feature performance, not for identifying the content of your local projects. Provider information: <a href="https://firebase.google.com/support/privacy">Firebase</a> and <a href="https://amplitude.com/privacy">Amplitude</a>.</p>
 
-<h2>6. Service providers</h2>
-<p>We share limited data with the following providers, each acting under its own privacy policy: Google Firebase (analytics and crash reporting), Amplitude (analytics), Adapty (subscription management), Apple (App Store payments), OpenRouter and its AI model providers (text generation), and Pixabay and Unsplash (stock images). These providers may process data outside your country, including in the United States and the European Union. We do not sell personal information.</p>
+<h2 id="s6"><i>6</i>Purchases and subscriptions</h2>
+<p>Apple processes payments and manages subscriptions. Carofy does not receive your full payment card details. Adapty supports subscription management and purchase analytics; it may process pseudonymous profile or installation identifiers, device information, product and transaction identifiers, subscription status, trial and renewal events, and paywall interactions. These data enable entitlement checks, purchase restoration and analysis of subscription performance. See <a href="https://adapty.io/privacy/">Adapty</a> and <a href="https://www.apple.com/legal/privacy/">Apple</a>.</p>
 
-<h2>7. Retention and deletion</h2>
-<p>Your projects exist only on your device; deleting the App removes them. Analytics and crash data is collected under random identifiers and kept by Firebase and Amplitude for their standard retention periods. Because this data is not linked to your name or contact details, we usually cannot tie it to a specific person. If you want us to request deletion of data associated with your device, email us and include any identifier you can provide, and we will do what is technically possible.</p>
+<h2 id="s7"><i>7</i>Stock search, sharing and support</h2>
+<p>When you search for stock images, search terms and necessary request information are processed to retrieve results from Pexels. See <a href="https://www.pexels.com/privacy-policy/">Pexels Privacy Policy</a>. When you share a file, the selected receiving app processes the file under its own policy. Carofy does not obtain social account credentials or access tokens. If you contact support through the in-app form or by email, we process your message, contact details you provide and any attachments or diagnostic information included, to respond and resolve the issue.</p>
 
-<h2>8. Your rights</h2>
-<p>Depending on where you live, you may have rights to access, correct, delete or restrict the use of your personal data, or to object to processing. Because we hold little identifiable data, these requests will usually be limited, but you may contact us at any time and we will respond within a reasonable time. You can also limit analytics tracking using the privacy settings on your device.</p>
+<h2 id="s8"><i>8</i>Purposes and legal bases</h2>
+<p>Where GDPR or similar rules apply, we process requested AI generation, stock search, subscription entitlement and user-requested support as necessary to provide the service or take steps at your request. We may rely on legitimate interests in service security, reliability, fraud prevention and resolving disputes, where those interests are not overridden by your rights. Optional analytics and other processing that requires consent are based on consent; you may withdraw it without affecting prior lawful processing. We retain or disclose records when necessary to meet legal obligations. Under other applicable laws we rely on the legal grounds permitted by those laws. Providing data needed for an online feature is optional, but that feature may not work without it.</p>
 
-<h2>9. Children</h2>
-<p>The App is not intended for children under 13, and we do not knowingly collect personal information from them. If you believe a child has provided data through the App, contact us and we will take steps to delete it.</p>
+<h2 id="s9"><i>9</i>Recipients and disclosures</h2>
+<p>Data may be shared with the service providers described above for the stated purposes, with professional advisers or authorities where necessary to comply with law or protect legal rights, and with a successor operator if the service is transferred with appropriate protections. We do not sell personal data or use it for targeted advertising. Third-party identifiers used for analytics and purchases are distinct from a Carofy account. We do not authorize third-party use beyond applicable agreements and lawful purposes.</p>
 
-<h2>10. Security</h2>
-<p>We rely on the security measures of the platforms and providers listed above and on keeping your content on your device. No method of storage or transmission is completely secure, so we cannot guarantee absolute security.</p>
+<h2 id="s10"><i>10</i>Retention and deletion</h2>
+<p>Local projects remain until you delete them or remove the App, subject to iOS backup behavior. Exported media is managed separately by you. Removing the App does not automatically erase analytics collected before deletion, provider records, purchase history or support correspondence, and does not cancel subscriptions. Analytics and technical records are retained according to their configured retention periods and the time needed for the stated purposes. Support and transaction records may be retained to resolve issues and meet legal obligations. We aim to delete or de-identify personal data when it is no longer needed, subject to applicable law. You may request deletion of identifiable data using the contact below; fully anonymous statistics cannot be linked back to you.</p>
 
-<h2>11. Changes to this policy</h2>
-<p>We may update this policy from time to time. The effective date at the top shows the latest version. If changes are significant, we will notify you in the App where appropriate.</p>
+<h2 id="s11"><i>11</i>International transfers and security</h2>
+<p>The operator is based in Belarus. External providers may process data in the United States or other countries where they or their subprocessors operate. Those countries may have different privacy laws from yours. Where required, transfers must use an applicable lawful transfer mechanism, such as an adequacy decision or appropriate contractual safeguards. Contact us for information about applicable safeguards. We use encrypted network connections and seek to apply reasonable technical and organizational protections; no system can guarantee absolute security.</p>
 
-<h2>12. Contact</h2>
-<p>Alexander Gromenkov, Belarus<br>Email: <a href="mailto:instyteam@gmail.com">instyteam@gmail.com</a></p>
-<p class="meta">See also our <a href="terms.html">Terms of Service</a>.</p>
-</main></body></html>
+<h2 id="s12"><i>12</i>Your rights under the GDPR</h2>
+<p>Where the General Data Protection Regulation (GDPR) applies, you have the following rights, subject to the conditions and exceptions established by law:</p>
+<dl>
+<dt>Access (Article 15)</dt><dd>Request confirmation of processing, a copy of your personal data and information about its use.</dd>
+<dt>Rectification (Article 16)</dt><dd>Ask us to correct inaccurate data or complete incomplete data.</dd>
+<dt>Erasure (Article 17)</dt><dd>Request deletion when the legal grounds for erasure apply.</dd>
+<dt>Restriction (Article 18)</dt><dd>Ask us to limit processing in the circumstances specified by law.</dd>
+<dt>Data portability (Article 20)</dt><dd>Receive data you provided in a structured, commonly used, machine-readable format and transmit it to another controller, where processing is automated and based on consent or contract.</dd>
+<dt>Objection (Article 21)</dt><dd>Object to processing based on legitimate interests on grounds relating to your situation, or to direct marketing at any time.</dd>
+<dt>Withdrawal of consent (Article 7)</dt><dd>Withdraw consent at any time without affecting the lawfulness of earlier processing.</dd>
+<dt>Automated decisions (Article 22)</dt><dd>Where applicable, be protected against solely automated decisions with legal or similarly significant effects. Carofy does not make such decisions.</dd>
+<dt>Complaint (Article 77)</dt><dd>Complain to a competent supervisory authority, including in the EU country where you live or work or where the alleged infringement occurred.</dd>
+</dl>
+<p>To exercise these rights, email <a href="mailto:instyteam@gmail.com">instyteam@gmail.com</a>. As Carofy has no accounts, we may need limited additional information to locate your records and, where reasonably necessary, verify your identity. We cannot retrieve projects stored only on your device or identify you from genuinely anonymous statistics. You may manage device permissions in iOS Settings.</p>
+<p>We respond without undue delay and within one month of receiving your request. If necessary due to complexity or volume, we may extend this period by up to two additional months and explain the extension within the first month. Requests are normally free of charge. If we cannot act, we will explain why within the applicable deadline and inform you of your complaint and judicial remedy options.</p>
+<p>Other local privacy laws may provide additional rights, including information about disclosures and opting out of certain uses. You may contact us at the same email address.</p>
+
+<h2 id="s13"><i>13</i>Children's privacy</h2>
+<p>Carofy is not specifically directed to children under 13. Independent use is intended for persons aged 13 or older, subject to higher local age requirements. Where parental consent is legally required, children may not use data-processing features without a compliant consent mechanism. We do not knowingly collect personal data from children below the applicable age without required authorization. If you believe a child has provided personal data without required consent, contact us so we can investigate and delete the data as appropriate. The App Store rating describes content suitability and is not a legal consent mechanism.</p>
+
+<h2 id="s14"><i>14</i>Updates and contact</h2>
+<p>We may update this Policy as features or legal requirements change. Material changes will be communicated where required, and new consent will be requested where legally necessary.</p>
+<address>
+<b>Gromenkov Alexander</b><br>
+Russiyanova str., 54, Minsk, Republic of Belarus<br>
+Email: <a href="mailto:instyteam@gmail.com">instyteam@gmail.com</a><br>
+Phone: <a href="tel:+375298627111">+375 29 862 71 11</a>
+</address>
+<p>For the rules governing use of the app, see our <a href="terms.html">Terms of Service</a>.</p>
+</main>
+
+<footer><div class="foot">
+<span>© Carofy · Gromenkov Alexander</span>
+<span><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></span>
+</div></footer>
+</body></html>
